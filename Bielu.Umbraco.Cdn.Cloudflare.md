@@ -4,6 +4,11 @@ This package is integration for cdn refresher for Umbraco, cdn settings are as f
     "cdn": {
       "cloudflare": {
         "enabled": true,
+        "Auditing": true,
+        "Preview": false,
+        "enterprise": false,
+        "apiKey": "apiKey",
+        "email" : "test@test.pl",
         "token": "token"
       }
     }
